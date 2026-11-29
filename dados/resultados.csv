@@ -1,0 +1,82 @@
+algoritmo,complexidade,tipo,n,comparacoes,trocas_movimentos,tempo_ms,tempo_desvio_ms,memoria_aux_bytes
+Bubble Sort,O(n^2),aleatorio,100,4872,2826,0.2153,0.0225,0
+Insertion Sort,O(n^2),aleatorio,100,2924,2918,0.0865,0.0140,0
+Selection Sort,O(n^2),aleatorio,100,4950,94,0.1160,0.0086,0
+Merge Sort,O(n log n),aleatorio,100,543,672,0.0334,0.0198,416
+Quick Sort,O(n log n),aleatorio,100,691,352,0.0710,0.0293,0
+Bubble Sort,O(n^2),aleatorio,1000,499290,253809,0.7647,0.4123,0
+Insertion Sort,O(n^2),aleatorio,1000,254804,254801,0.5458,0.1987,0
+Selection Sort,O(n^2),aleatorio,1000,499500,991,0.4099,0.3005,0
+Merge Sort,O(n log n),aleatorio,1000,8693,9976,0.1048,0.0114,4016
+Quick Sort,O(n log n),aleatorio,1000,11265,5545,0.0745,0.0135,0
+Bubble Sort,O(n^2),aleatorio,5000,12490360,6214920,8.1160,0.1841,0
+Insertion Sort,O(n^2),aleatorio,5000,6219909,6219908,4.2279,0.1692,0
+Selection Sort,O(n^2),aleatorio,5000,12497500,4988,4.7380,0.2012,0
+Merge Sort,O(n log n),aleatorio,5000,55171,61808,0.3891,0.0074,20016
+Quick Sort,O(n log n),aleatorio,5000,69532,37016,0.2294,0.0164,0
+Bubble Sort,O(n^2),aleatorio,10000,49980294,24895898,42.9715,6.0064,0
+Insertion Sort,O(n^2),aleatorio,10000,24905893,24905886,18.4442,1.6295,0
+Selection Sort,O(n^2),aleatorio,10000,49995000,9986,21.4372,2.1737,0
+Merge Sort,O(n log n),aleatorio,10000,120448,133616,0.9530,0.1638,40016
+Quick Sort,O(n log n),aleatorio,10000,155708,82854,0.4687,0.0503,0
+Bubble Sort,O(n^2),aleatorio,50000,1249951347,626425853,2019.2459,107.2545,0
+Insertion Sort,O(n^2),aleatorio,50000,626475839,626475837,441.9704,23.0187,0
+Selection Sort,O(n^2),aleatorio,50000,1249975000,49994,614.2863,31.0391,0
+Merge Sort,O(n log n),aleatorio,50000,718001,784464,4.4742,0.4127,200016
+Quick Sort,O(n log n),aleatorio,50000,899024,466856,2.9669,0.0459,0
+Merge Sort,O(n log n),aleatorio,100000,1536364,1668928,8.4459,0.3131,400016
+Quick Sort,O(n log n),aleatorio,100000,1862963,922219,5.4285,0.2681,0
+Bubble Sort,O(n^2),ordenado,100,99,0,0.0015,0.0003,0
+Insertion Sort,O(n^2),ordenado,100,99,0,0.0015,0.0002,0
+Selection Sort,O(n^2),ordenado,100,4950,0,0.0047,0.0007,0
+Merge Sort,O(n log n),ordenado,100,356,672,0.0063,0.0006,416
+Quick Sort,O(n log n),ordenado,100,669,126,0.0036,0.0005,0
+Bubble Sort,O(n^2),ordenado,1000,999,0,0.0018,0.0003,0
+Insertion Sort,O(n^2),ordenado,1000,999,0,0.0021,0.0001,0
+Selection Sort,O(n^2),ordenado,1000,499500,0,0.2073,0.0150,0
+Merge Sort,O(n log n),ordenado,1000,5044,9976,0.0300,0.0011,4016
+Quick Sort,O(n log n),ordenado,1000,9520,1022,0.0128,0.0024,0
+Bubble Sort,O(n^2),ordenado,5000,4999,0,0.0042,0.0011,0
+Insertion Sort,O(n^2),ordenado,5000,4999,0,0.0061,0.0004,0
+Selection Sort,O(n^2),ordenado,5000,12497500,0,5.3317,0.6920,0
+Merge Sort,O(n log n),ordenado,5000,32004,61808,0.1555,0.0142,20016
+Quick Sort,O(n log n),ordenado,5000,60678,5904,0.0616,0.0167,0
+Bubble Sort,O(n^2),ordenado,10000,9999,0,0.0044,0.0004,0
+Insertion Sort,O(n^2),ordenado,10000,9999,0,0.0119,0.0008,0
+Selection Sort,O(n^2),ordenado,10000,49995000,0,19.2883,0.4036,0
+Merge Sort,O(n log n),ordenado,10000,69008,133616,0.3133,0.0182,40016
+Quick Sort,O(n log n),ordenado,10000,131343,11808,0.1272,0.0114,0
+Bubble Sort,O(n^2),ordenado,50000,49999,0,0.0183,0.0009,0
+Insertion Sort,O(n^2),ordenado,50000,49999,0,0.0500,0.0045,0
+Selection Sort,O(n^2),ordenado,50000,1249975000,0,482.5980,8.3237,0
+Merge Sort,O(n log n),ordenado,50000,401952,784464,1.8670,0.0650,200016
+Quick Sort,O(n log n),ordenado,50000,782779,65535,0.8256,0.1310,0
+Merge Sort,O(n log n),ordenado,100000,853904,1668928,4.6471,0.2479,400016
+Quick Sort,O(n log n),ordenado,100000,1665551,131070,1.4376,0.0683,0
+Bubble Sort,O(n^2),inverso,100,4950,4950,0.0334,0.0270,0
+Insertion Sort,O(n^2),inverso,100,4950,5049,0.0050,0.0005,0
+Selection Sort,O(n^2),inverso,100,4950,50,0.0053,0.0005,0
+Merge Sort,O(n log n),inverso,100,316,672,0.0054,0.0006,416
+Quick Sort,O(n log n),inverso,100,868,420,0.0041,0.0007,0
+Bubble Sort,O(n^2),inverso,1000,499500,499500,0.5347,0.1409,0
+Insertion Sort,O(n^2),inverso,1000,499500,500499,0.3334,0.0100,0
+Selection Sort,O(n^2),inverso,1000,499500,500,0.3801,0.1031,0
+Merge Sort,O(n log n),inverso,1000,4932,9976,0.0368,0.0060,4016
+Quick Sort,O(n log n),inverso,1000,15849,6970,0.0222,0.0030,0
+Bubble Sort,O(n^2),inverso,5000,12497500,12497500,9.8626,0.1893,0
+Insertion Sort,O(n^2),inverso,5000,12497500,12502499,8.3576,0.1122,0
+Selection Sort,O(n^2),inverso,5000,12497500,2500,6.4192,0.1508,0
+Merge Sort,O(n log n),inverso,5000,29804,61808,0.1556,0.0200,20016
+Quick Sort,O(n log n),inverso,5000,106182,45496,0.1248,0.0129,0
+Bubble Sort,O(n^2),inverso,10000,49995000,49995000,39.3151,0.1463,0
+Insertion Sort,O(n^2),inverso,10000,49995000,50004999,33.8333,0.8295,0
+Selection Sort,O(n^2),inverso,10000,49995000,5000,26.3340,1.4360,0
+Merge Sort,O(n log n),inverso,10000,64608,133616,0.3907,0.0863,40016
+Quick Sort,O(n log n),inverso,10000,234923,99730,0.2510,0.0262,0
+Bubble Sort,O(n^2),inverso,50000,1249975000,1249974998,1004.9660,4.0372,0
+Insertion Sort,O(n^2),inverso,50000,1249975000,1250024997,840.4509,10.7029,0
+Selection Sort,O(n^2),inverso,50000,1249975000,25001,677.6099,41.4455,0
+Merge Sort,O(n log n),inverso,50000,382513,784464,1.7726,0.0813,200016
+Quick Sort,O(n log n),inverso,50000,1433151,598650,1.4207,0.0392,0
+Merge Sort,O(n log n),inverso,100000,815027,1668928,3.9361,0.3585,400016
+Quick Sort,O(n log n),inverso,100000,3107286,1291685,2.8713,0.0663,0
